@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Consulta de endereços brasileiros</title>
+</head>
+<body>
+    <main>
+        <section id="principal">
+
+            <div id="titulo">
+                <h1>Consulta de Endereços</h1>
+                <i class="ri-map-pin-2-fill"></i>
+            </div>
+            <div id="conteiner">
+                <div class="itens">
+                    <label for="cep">Informe o CEP:</label>
+                    <input type="text" id="cep" placeholder="00000000" required>
+                </div>
+                <div class="button">
+                    <button type="submit">Buscar</button>
+                </div>
+                <div class="itens">
+                    <p id="respostaInvalida"></p>
+                </div>
+
+
+                <div class="itens">
+                    <p class="label">Logradoro:</p>
+                    <p class="caixa" id="logra"></p>
+                </div>
+                <div class="itens">
+                    <p class="label">Bairro:</p>
+                    <p class="caixa" id="bairro"></p>
+                </div>
+                <div class="itens">
+                    <p class="label">Localidade:</p>
+                    <p class="caixa" id="loca"></p>
+                </div>
+                <div class="itens">
+                    <p class="label">Estado:</p>
+                    <p class="caixa" id="estado"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 - Desenvolvido por Maize Costa</p>
+    </footer>
+    <script src="./scr/script.js"></script>
+</body>
+</html>

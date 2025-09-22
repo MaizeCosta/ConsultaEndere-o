@@ -1,0 +1,135 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#conteiner label, .label, p{
+    font-size: 20px;
+}
+label, .label{
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+input{
+    padding: 6px;
+    font-size: 16px;
+}
+.caixa{
+    background-color: white;
+    width: 100%;
+    height: 30px;
+    border: #0f0f0f solid 1px;
+    padding: 5px;
+}
+#principal{
+    background-color: #fbca01;
+    width: 100vw;
+    height: 94vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    padding: 20px;
+    gap: 25px;
+}
+#titulo{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    width: 88vw;
+}
+#titulo h1{
+    font-size: 50px;
+}
+#titulo i{
+    font-size: 45px;
+}
+#conteiner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25vw;
+    height: 70vh;
+    gap: 10px;
+}
+#conteiner .itens{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+button{
+    margin: 3px 10px;
+    padding:6px 30px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    color: white;
+    background-color:#0f0f0f;
+    cursor: pointer;
+}
+button:hover{
+    background-color:#333333;
+}
+#respostaInvalida{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content:end;
+    align-items: center;
+    background-color: #0f0f0f;
+    width: 100vw;
+    height: 6vh;
+    padding: 0px 35px 0px 0px;
+    color: white;
+}
+footer p {
+    font-size: 15px;
+}
+
+/*RESPONSIVIDADE*/
+@media(max-width: 910px){
+    #conteiner{
+    width: 35vw;
+    }
+}
+
+@media(max-width: 668px){
+    #titulo{
+    gap: 10px;
+    }
+    #titulo h1{
+    font-size: 38px;
+    }
+    #titulo i{
+    font-size: 30px;
+    }
+    #conteiner{
+    width: 45vw;
+    }
+}
+
+@media(max-width: 499px){
+    #titulo{
+    gap: 11px;
+    flex-direction: column-reverse;
+    }
+    #titulo h1{
+    font-size: 35px;
+    text-align: center;
+    }
+    #titulo i{
+    font-size: 38px;
+    }
+    #conteiner{
+    height: 48vh;
+    width: 65vw;
+    }
+    #principal{
+    gap: 80px;
+}
+}
