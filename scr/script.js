@@ -8,8 +8,9 @@ let estado = document.getElementById("estado");
 
 butao.addEventListener("click", ()=>{
     let cep = cepInput.value;
+    let cepLimpo = cep.replace("-","");
     
-    if(cep ==""){
+    if(cepLimpo ==""){
         logra.innerText = "";
         bairro.innerText = "";
         loca.innerText = "";
@@ -17,7 +18,7 @@ butao.addEventListener("click", ()=>{
 
         respostaInvalida.innerText = "Informe um CEP";
     }
-    else if(cep.length != 8){
+    else if(cepLimpo.length != 8){
         logra.innerText = "";
         bairro.innerText = "";
         loca.innerText = "";
@@ -26,13 +27,13 @@ butao.addEventListener("click", ()=>{
         respostaInvalida.innerText = "CEP incompleto, digite 8 digitos";
     } else{
         respostaInvalida.innerText = ""
-        getEndereco(cep);
+        getEndereco(cepLimpo);
     }
 })
 
     
-async function getEndereco(cep) {
-    const URL = `https://viacep.com.br/ws/${cep}/json/`;
+async function getEndereco(cepLimpo) {
+    const URL = `https://viacep.com.br/ws/${cepLimpo}/json/`;
         
     const response = await fetch(URL);
     const data = await response.json();
